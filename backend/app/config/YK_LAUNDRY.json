@@ -1,0 +1,123 @@
+{
+    "business_id": "YK_LAUNDRY",
+  "business_name": "YK Laundry Services",
+  "currency": "AED",
+
+  "branches": [
+    {
+      "branch_id": "BRANCH_1",
+      "branch_name": "AL Barsha",
+      "whatsapp": "917036011086"
+    },
+    {
+      "branch_id": "BRANCH_2",
+      "branch_name": "Branch 2",
+      "whatsapp": "971500000000"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CLOTHES",
+      "category_name": "Clothes",
+      "items": [
+        {
+          "item_id": "ITEM_SHIRT",
+          "item_name": "Shirt",
+          "aliases": ["shirt", "shrt", "shrit", "शर्ट"],
+          "services": [
+            {
+              "service_id": "WASH",
+              "service_name": "Wash",
+              "price": 5
+            },
+            {
+              "service_id": "DRY_CLEAN",
+              "service_name": "Dry Clean",
+              "price": 8
+            },
+            {
+              "service_id": "IRON",
+              "service_name": "Iron",
+              "price": 3
+            }
+          ]
+        },
+        {
+          "item_id": "ITEM_TROUSER",
+          "item_name": "Trouser",
+          "aliases": ["trouser", "pant", "pants", "पैंट"],
+          "services": [
+            {
+              "service_id": "WASH",
+              "service_name": "Wash",
+              "price": 6
+            },
+            {
+              "service_id": "DRY_CLEAN",
+              "service_name": "Dry Clean",
+              "price": 10
+            },
+            {
+              "service_id": "IRON",
+              "service_name": "Iron",
+              "price": 4
+            }
+          ]
+        },
+        {
+          "item_id": "ITEM_TSHIRT",
+          "item_name": "T-Shirt",
+          "aliases": ["tshirt", "t-shirt", "tee", "टी शर्ट"],
+          "services": [
+            {
+              "service_id": "WASH",
+              "service_name": "Wash",
+              "price": 5
+            },
+            {
+              "service_id": "IRON",
+              "service_name": "Iron",
+              "price": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "HOUSEHOLD",
+      "category_name": "Household",
+      "items": [
+        {
+          "item_id": "ITEM_BLANKET",
+          "item_name": "Blanket",
+          "aliases": ["blanket", "कंबल"],
+          "services": [
+            {
+              "service_id": "WASH",
+              "service_name": "Wash",
+              "price": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "SHOES",
+      "category_name": "Shoes",
+      "items": [
+        {
+          "item_id": "ITEM_SHOES",
+          "item_name": "Shoes",
+          "aliases": ["shoes", "shoe", "जूते"],
+          "services": [
+            {
+              "service_id": "SHOE_CLEAN",
+              "service_name": "Shoe Cleaning",
+              "price": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

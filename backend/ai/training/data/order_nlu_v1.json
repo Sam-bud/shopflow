@@ -1,0 +1,102 @@
+[
+  {
+    "text": "3 shirts wash",
+    "tokens": ["3", "shirts", "wash"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "wash 2 shirts",
+    "tokens": ["wash", "2", "shirts"],
+    "labels": ["B-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "teen shirts wash",
+    "tokens": ["teen", "shirts", "wash"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "2 pants dry clean",
+    "tokens": ["2", "pants", "dry", "clean"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE", "I-SERVICE"]
+  },
+  {
+    "text": "press 4 shirts",
+    "tokens": ["press", "4", "shirts"],
+    "labels": ["B-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "please wash 3 shirts",
+    "tokens": ["please", "wash", "3", "shirts"],
+    "labels": ["O", "B-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "I need 5 shirts washed",
+    "tokens": ["I", "need", "5", "shirts", "washed"],
+    "labels": ["O", "O", "B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "dry clean 2 trousers",
+    "tokens": ["dry", "clean", "2", "trousers"],
+    "labels": ["B-SERVICE", "I-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "iron 6 shirts",
+    "tokens": ["iron", "6", "shirts"],
+    "labels": ["B-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "4 pants ironing",
+    "tokens": ["4", "pants", "ironing"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "do shirts wash",
+    "tokens": ["do", "shirts", "wash"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "char shirts iron",
+    "tokens": ["char", "shirts", "iron"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "mujhe teen shirts wash karna hai",
+    "tokens": ["mujhe", "teen", "shirts", "wash", "karna", "hai"],
+    "labels": ["O", "B-QUANTITY", "B-ITEM", "B-SERVICE", "O", "O"]
+  },
+  {
+    "text": "do pants dry clean karo",
+    "tokens": ["do", "pants", "dry", "clean", "karo"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE", "I-SERVICE", "O"]
+  },
+  {
+    "text": "please iron my 3 shirts",
+    "tokens": ["please", "iron", "my", "3", "shirts"],
+    "labels": ["O", "B-SERVICE", "O", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "I have 2 shirts for washing",
+    "tokens": ["I", "have", "2", "shirts", "for", "washing"],
+    "labels": ["O", "O", "B-QUANTITY", "B-ITEM", "O", "B-SERVICE"]
+  },
+  {
+    "text": "wash 3 shirts and dry clean 2 pants",
+    "tokens": ["wash", "3", "shirts", "and", "dry", "clean", "2", "pants"],
+    "labels": ["B-SERVICE", "B-QUANTITY", "B-ITEM", "O", "B-SERVICE", "I-SERVICE", "B-QUANTITY", "B-ITEM"]
+  },
+  {
+    "text": "3 shirts wash and 2 trousers iron",
+    "tokens": ["3", "shirts", "wash", "and", "2", "trousers", "iron"],
+    "labels": ["B-QUANTITY", "B-ITEM", "B-SERVICE", "O", "B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "I want 2 shoes cleaning",
+    "tokens": ["I", "want", "2", "shoes", "cleaning"],
+    "labels": ["O", "O", "B-QUANTITY", "B-ITEM", "B-SERVICE"]
+  },
+  {
+    "text": "clean 3 shoes please",
+    "tokens": ["clean", "3", "shoes", "please"],
+    "labels": ["B-SERVICE", "B-QUANTITY", "B-ITEM", "O"]
+  }
+]
