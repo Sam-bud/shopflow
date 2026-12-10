@@ -1,0 +1,122 @@
+[
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "ITEM",
+    "id": "ITEM_SHIRT",
+    "name": "Shirt",
+    "category_id": "CLOTHES",
+    "text": "Item: Shirt. Aliases: shirt, shrt, shrit, शर्ट."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "WASH",
+    "name": "Wash",
+    "item_id": "ITEM_SHIRT",
+    "text": "Service: Wash for item Shirt."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "DRY_CLEAN",
+    "name": "Dry Clean",
+    "item_id": "ITEM_SHIRT",
+    "text": "Service: Dry Clean for item Shirt."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "IRON",
+    "name": "Iron",
+    "item_id": "ITEM_SHIRT",
+    "text": "Service: Iron for item Shirt."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "ITEM",
+    "id": "ITEM_TROUSER",
+    "name": "Trouser",
+    "category_id": "CLOTHES",
+    "text": "Item: Trouser. Aliases: trouser, pant, pants, पैंट."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "WASH",
+    "name": "Wash",
+    "item_id": "ITEM_TROUSER",
+    "text": "Service: Wash for item Trouser."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "DRY_CLEAN",
+    "name": "Dry Clean",
+    "item_id": "ITEM_TROUSER",
+    "text": "Service: Dry Clean for item Trouser."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "IRON",
+    "name": "Iron",
+    "item_id": "ITEM_TROUSER",
+    "text": "Service: Iron for item Trouser."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "ITEM",
+    "id": "ITEM_TSHIRT",
+    "name": "T-Shirt",
+    "category_id": "CLOTHES",
+    "text": "Item: T-Shirt. Aliases: tshirt, t-shirt, tee, टी शर्ट."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "WASH",
+    "name": "Wash",
+    "item_id": "ITEM_TSHIRT",
+    "text": "Service: Wash for item T-Shirt."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "IRON",
+    "name": "Iron",
+    "item_id": "ITEM_TSHIRT",
+    "text": "Service: Iron for item T-Shirt."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "ITEM",
+    "id": "ITEM_BLANKET",
+    "name": "Blanket",
+    "category_id": "HOUSEHOLD",
+    "text": "Item: Blanket. Aliases: blanket, कंबल."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "WASH",
+    "name": "Wash",
+    "item_id": "ITEM_BLANKET",
+    "text": "Service: Wash for item Blanket."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "ITEM",
+    "id": "ITEM_SHOES",
+    "name": "Shoes",
+    "category_id": "SHOES",
+    "text": "Item: Shoes. Aliases: shoes, shoe, जूते."
+  },
+  {
+    "business_id": "YK_LAUNDRY",
+    "type": "SERVICE",
+    "id": "SHOE_CLEAN",
+    "name": "Shoe Cleaning",
+    "item_id": "ITEM_SHOES",
+    "text": "Service: Shoe Cleaning for item Shoes."
+  }
+]

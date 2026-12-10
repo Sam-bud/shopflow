@@ -1,0 +1,86 @@
+{
+  "business_id": "YK_LAUNDRY",
+
+  "items": [
+    {
+      "item_id": "SHIRT",
+      "name": "shirt",
+      "aliases": [
+        "shirt",
+        "shirts",
+        "t-shirt",
+        "tshirts",
+        "tee"
+      ]
+    },
+    {
+      "item_id": "TROUSER",
+      "name": "trouser",
+      "aliases": [
+        "trouser",
+        "trousers",
+        "pant",
+        "pants"
+      ]
+    },
+    {
+      "item_id": "SHOES",
+      "name": "shoes",
+      "aliases": [
+        "shoe",
+        "shoes",
+        "sneakers",
+        "sports shoes"
+      ]
+    },
+    {
+      "item_id": "BLANKET",
+      "name": "blanket",
+      "aliases": [
+        "blanket",
+        "blankets"
+      ]
+    }
+  ],
+
+  "services": [
+    {
+      "service_id": "WASH",
+      "name": "wash",
+      "aliases": [
+        "wash",
+        "washing",
+        "washed"
+      ]
+    },
+    {
+      "service_id": "DRY_CLEAN",
+      "name": "dry clean",
+      "aliases": [
+        "dry clean",
+        "dry cleaning",
+        "dryclean"
+      ]
+    },
+    {
+      "service_id": "IRON",
+      "name": "iron",
+      "aliases": [
+        "iron",
+        "ironing",
+        "press",
+        "pressing"
+      ]
+    },
+    {
+      "service_id": "SHOE_CLEANING",
+      "name": "shoe cleaning",
+      "aliases": [
+        "shoe cleaning",
+        "shoes cleaning",
+        "clean shoes",
+        "shoe wash"
+      ]
+    }
+  ]
+}
